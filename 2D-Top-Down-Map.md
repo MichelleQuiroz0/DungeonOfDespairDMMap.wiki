@@ -1,4 +1,3 @@
-# To do...
-## 2nd Level Heading
+After picking the theme of my map, my next step in the process was visualizing the layout. Using Photoshop, I created a level with some open areas and pathways. There are also two floors which adds on to the choices the player's can take when moving. I also provided a map key to show where weapons and pickups are.
 
 ![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/dungeonofdespair.jpg)
