@@ -19,9 +19,11 @@ The metrics are recorded as follows:
 
 * Easy jump height - easy jumps up will be this height
  
-   Dimensions: 22 units high
+   Dimensions: 20 units high
 
 * Max jump height - harder jumps up will be this height.
+
+   Dimensions : 42 units high
 
 * Rocket jump height - jumps that require rocket jumping will be this height
 
