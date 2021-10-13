@@ -1,1 +1,22 @@
-To do: Metrics here
+The third step this level's development involves its metrics. Metrics are tested on a prototype map to determine dimensions of the level via quake units.
+
+The metrics are recorded as follows:
+
+Minimum path width - no paths narrower than this
+Dimensions : 64 quake units wide
+
+Half cover height - player can shoot over this)
+Dimensions 32 quake units high
+
+Full cover height - fully blocks player
+Dimensions: 64 quake units high x 48 quake units wide
+
+Easy jump height - easy jumps up will be this height. 
+Dimensions 22 units high
+
+Max jump height - harder jumps up will be this height.
+Rocket jump height - jumps that require rocket jumping will be this height
+
+Easy jump length - easy jumpable gaps will be this long.
+
+Hard jump length - harder jumpable gaps will be this long
