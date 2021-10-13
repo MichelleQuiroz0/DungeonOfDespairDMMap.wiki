@@ -27,6 +27,8 @@ The metrics are recorded as follows:
 
 * Rocket jump height - jumps that require rocket jumping will be this height
 
+   Dimensions : 90 units high
+
 * Easy jump length - easy jumpable gaps will be this long.
 
 * Hard jump length - harder jumpable gaps will be this long
