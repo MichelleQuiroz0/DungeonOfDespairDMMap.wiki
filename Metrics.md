@@ -31,4 +31,8 @@ The metrics are recorded as follows:
 
 * Easy jump length - easy jumpable gaps will be this long.
 
+   Dimensions : 128 units long
+
 * Hard jump length - harder jumpable gaps will be this long
+
+   Dimensions : 208 units long
