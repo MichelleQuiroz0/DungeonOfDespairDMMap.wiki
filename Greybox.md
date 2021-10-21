@@ -4,4 +4,4 @@ After figuring the theme, metrics, and the top down level layout, I used the Tre
 
 To see how it looks like in-game, check out my video walkthrough by clicking on the thumbnail below! 
 
- [![YouTube thumbnail](https://youtu.be/KIUIcpUuemw)](https://youtu.be/KIUIcpUuemw)
+ [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=KIUIcpUuemw&t=1s)](https://youtu.be/KIUIcpUuemw)
