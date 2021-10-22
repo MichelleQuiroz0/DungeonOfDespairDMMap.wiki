@@ -36,6 +36,7 @@ I took the feedback about the lava and expanded it here to make it a tougher cha
 
 ## Dungeon Cell Block Room
 
+For the area with the dual staircases, I've changed into a cell block or cell holding area. Here I created cages and cells that players can enter inside to use for means of cover, as well as to collect pickups stored inside in order to recover. On the second level, archways and windows are added for both players to shoot at each other. These arches do not cover the entirety of the second level to allow for greater moments of vulnerability for players above. These archways and walls also hide away the thundergun, providing a surprise for players who manage to walk up top.
 
 ### Original Room(in game):
 ![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/CellDUngeonRoomV1.png)
@@ -47,7 +48,7 @@ I took the feedback about the lava and expanded it here to make it a tougher cha
 ![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/DungeonCellBlock_InGame.png)
 
 ## Pendulum Torture Room
-
+One of the smaller corner rooms became the pendulum torture room, with providing spikes, pendulum blades, and torture tables to be used as cover. Players can maneuver around this large group of cover to find more means to dodge their opponent. Players on the ground can use the spikes to weave around and choose a staircase in order to defeat an enemy player at the top, making it easier for ground players, and challenging for higher up players.
 
 ### Original Room(in game):
 ![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/TortureRoomV1.png)
@@ -60,7 +61,7 @@ I took the feedback about the lava and expanded it here to make it a tougher cha
 
 ## Pillar Array Room
 
-
+The rectangular room with the dual lava pits now contains wide and tall pillars for means of cover. The Lava ppols have also been extended to add for risk whenever players move around and encounter an enemy player.
 ### Original Room(in game):
 ![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/SMallLavaPillarRoomV1.png)
 
