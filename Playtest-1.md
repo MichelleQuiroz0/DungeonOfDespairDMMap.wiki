@@ -3,5 +3,6 @@ After creating the first greybox iteration of my level, the next step was to get
 Overall, playtesters enjoyed the game.
 The verticality height was good, adding versatility to player options. Due to the scale, pathways were large enough to traverse through with minimal collision.
 
+![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/Playtest1Highlight1.png)
 
 However, important areas of note include the suggestions of cover and length of the level. The level was indeed quite big, but I wanted to get a good scale of it in a real match. Thanks to my players, I can see now that the map needs to be scaled down. To fix this, I'll scale the map down and I'll remove some rooms so there's less for players to travers and get lost around. 
