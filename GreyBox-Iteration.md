@@ -26,59 +26,59 @@ The first room I focused on was the large room with the over-arching diagonal br
 
 
 ### Original Room(in game):
-
+![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/RocketRoomV1.png)
 
 ### New Room(in Trenchbroom):
-
+![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/Winding%20Pillar%20Room.png)
 
 ### New Room(in game):
-
+![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/SpiralPillars_inGame.png)
 
 ## Dungeon Cell Block Room
 
 
 ### Original Room(in game):
-
+![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/CellDUngeonRoomV1.png)
 
 ### New Room(in Trenchbroom):
-
+![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/DungeonCellsRoom2.png)
 
 ### New Room(in game):
-
+![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/DungeonCellBlock_InGame.png)
 
 ## Pendulum Torture Room
 
 
 ### Original Room(in game):
-
+![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/TortureRoomV1.png)
 
 ### New Room(in Trenchbroom):
-
+![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/Pendulum%20Torture%20Room1.png)
 
 ### New Room(in game):
-
+![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/PendulumTortureRoom_inGame.png)
 
 ## Pillar Array Room
 
 
 ### Original Room(in game):
-
+![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/SMallLavaPillarRoomV1.png)
 
 ### New Room(in Trenchbroom):
-
+![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/Pillar%20Room.png)
 
 ### New Room(in game):
-
+![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/PillarRoom_InGame.png)
 
 
 ## Dangerous Spiked Pathway
 
 
 ### Original Room(in game):
-
+![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/PathwayV1.png)
 
 ### New Room(in Trenchbroom):
-
+![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/SpikedHallway2.png)
 
 ### New Room(in game):
-
+![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/Pathway_inGame.png)
