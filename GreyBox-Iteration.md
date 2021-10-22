@@ -18,3 +18,67 @@ The first room I focused on was the large room with the over-arching diagonal br
 
 ### New Room(in Trenchbroom):
 ![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/Cell%20LavaDunk%20Room%201.png)
+
+### New Room(in game):
+![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/CeilingCells_inGame.png)
+
+## Spiral Pillar Room
+
+
+### Original Room(in game):
+
+
+### New Room(in Trenchbroom):
+
+
+### New Room(in game):
+
+
+## Dungeon Cell Block Room
+
+
+### Original Room(in game):
+
+
+### New Room(in Trenchbroom):
+
+
+### New Room(in game):
+
+
+## Pendulum Torture Room
+
+
+### Original Room(in game):
+
+
+### New Room(in Trenchbroom):
+
+
+### New Room(in game):
+
+
+## Pillar Array Room
+
+
+### Original Room(in game):
+
+
+### New Room(in Trenchbroom):
+
+
+### New Room(in game):
+
+
+
+## Dangerous Spiked Pathway
+
+
+### Original Room(in game):
+
+
+### New Room(in Trenchbroom):
+
+
+### New Room(in game):
+
