@@ -23,7 +23,7 @@ The first room I focused on was the large room with the over-arching diagonal br
 ![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/CeilingCells_inGame.png)
 
 ## Spiral Pillar Room
-
+I took the feedback about the lava and expanded it here to make it a tougher challenge to traverse. I also added pillar structures and three winding staircases. The pillar is so tall, it's hard to see what's waiting at the top, which provides a sense of mystery and can entice players to explore the spiral pillars. Especially since a nearby smaller pillar contains a health pick up on the top. These spiral pillars can act as both cover and an open space. If the player can reach in between the pillars, or hide behind one, it can provide some cover. However, as they wind around the pillar's stairs, they leave themselves vulnerable to passing players who can spot them easily and contest for the pillar's treasure. This tension can cause slip ups to players, and if they don't make it to the top and collect the rocket launcher there to defend themselves, they is a chance they will fall off the pillar and land in the lava pit below. These decisions were made to ensure that obtaining the rocket launcher was at a higher difficulty than the previous room iteration.
 
 ### Original Room(in game):
 ![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/RocketRoomV1.png)
