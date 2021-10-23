@@ -74,7 +74,7 @@ The rectangular room with the dual lava pits now contains wide and tall pillars 
 
 ## Dangerous Spiked Pathway
 
-
+One of the long pathways was kept in this iteration. Changes made included a different armor pickup, as well as spikes that serve as both obstacles that get in the way of the player's path, and as cover whenever they encounter an enemy player along the way.
 ### Original Room(in game):
 ![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/QuakeGreyboxIteration2/PathwayV1.png)
 
