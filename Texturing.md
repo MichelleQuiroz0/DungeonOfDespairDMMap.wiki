@@ -2,6 +2,8 @@
 
 I wanted to created an old and damaged looking underground dungeon, so the textures I used for the Dungeon of Despair feature grey bricks, skulls, skeletons, lava, various colors of metal for contrast, arches, and stained glass. Textures were specifically chosen for their dark and gloomy coloring, how well they would fit the theme and to help players understand the environment they are within. Textures were also chosen to be relative and cohesive to one another to make the map aesthetically pleasing as well as to better interpret the theme.
 
+In this room, which is the cell block room, I used textures to highlight the cages and the windows as old aging yellow metals. The rest of the room contains textures that are various shades of grey, but they are different enough to help the player differentiate between the floor, the ceiling, and the walls. Some walls contain textures of relative art such as chains on the wall to insinuate that prisoners have been chained here. Or how there is a hooded skeletal figure on the some walls to add to the emotion of fear and despair, as death can be looming nearby.
+
 ![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/Iteration3_Textures_3.png)
 
 ![](https://github.com/MichelleQuiroz0/DungeonOfDespairDMMap/blob/main/Images/Iteration3_Textures_5.png)
