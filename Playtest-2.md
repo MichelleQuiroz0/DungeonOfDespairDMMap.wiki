@@ -1,1 +1,1 @@
-To DO
+Before doing this second playtest, I did encounter some errors that kept the map from vis-ing in the compiler and from loading in the multiplayer server. This error involves a healing degenerate edge. I have discovered that it was due to complex geometry I created that weren't cut correctly, so their vertices were possibly off grid. In order to fix this, I find the offending brushes, deleted them, and created new simpler geometry using the brush tool and the clip tool. 
